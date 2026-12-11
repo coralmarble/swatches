@@ -18,7 +18,7 @@ html, body {
   background-image: url(assets/background/background.jpg);
   background-color: #fbcbc9;
   background-size: cover;
-  background-position: center;
+  background-position: center top;
   background-repeat: no-repeat;
   position: absolute;
   top: 0;
@@ -30,8 +30,8 @@ html, body {
 
 .grid-container {
   display: grid;
-  grid-template-columns: repeat(8, 72px);
-  grid-template-rows: repeat(8, 72px);
+  grid-template-columns: repeat(8, 62px);
+  grid-template-rows: repeat(8, 62px);
   row-gap: 6px;
   column-gap: 6px;
   justify-content: center;
@@ -39,8 +39,8 @@ html, body {
 }
 
 .grid-item img {
-  width: 72px;
-  height: 72px;
+  width: 62px;
+  height: 62px;
   object-fit: cover;
   border-radius: 6px;
 }
