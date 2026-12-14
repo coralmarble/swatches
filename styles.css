@@ -25,8 +25,8 @@ html, body {
 
 .grid-container {
   display: grid;
-  grid-template-columns: repeat(8, 62px);
-  grid-template-rows: repeat(8, 62px);
+  grid-template-columns: repeat(8, 72px);
+  grid-template-rows: repeat(8, 72px);
   row-gap: 6px;
   column-gap: 6px;
   justify-content: center;
@@ -34,8 +34,8 @@ html, body {
 }
 
 .grid-item img {
-  width: 62px;
-  height: 62px;
+  width: 72px;
+  height: 72px;
   object-fit: cover;
   border-radius: 6px;
 }
