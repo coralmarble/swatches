@@ -38,12 +38,9 @@ html, body {
   height: 72px;
   object-fit: cover;
   border-radius: 6px;
-}
-
-.grid-item a {
   display: block;
 }
 
-.grid-item img {
+.grid-item a {
   display: block;
 }
